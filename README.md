@@ -46,7 +46,7 @@ Mobile engineer specialising in Flutter, with 3 years shipping Arabic-first (RTL
 
 | App | What it does | Links |
 |---|---|---|
-| **Network Cards** | Buy Wi-Fi network cards and mobile top-ups from your phone instead of a shop. My own app, lead developer. | [Google Play](https://play.google.com/store/apps/details?id=com.netcard.sam) · [App Store](https://apps.apple.com/us/app/id6752605254) |
+| **Network Cards** | Buy Wi-Fi network cards and mobile top-ups from your phone instead of a shop. My own app, lead developer. | [Google Play](https://play.google.com/store/apps/details?id=com.netcard.sam) |
 | **Treasure Challenge** | Pass-and-play Arabic party game for friends sitting together. My own app, solo. | [Google Play](https://play.google.com/store/apps/details?id=com.kanzgame.sam) |
 | **Boncafe** | Coffee chain customer app: phone sign-in, nearest branch on a map and account features. Built at Etqan. | [Google Play](https://play.google.com/store/apps/details?id=com.boncafe.boncafe_mobile) |
 | **Salis Seller** | Van sales app for field reps: sell, invoice, collect payments and manage van stock. Built at Etqan. | [Google Play](https://play.google.com/store/apps/details?id=com.salis.seller.android) |
